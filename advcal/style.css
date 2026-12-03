@@ -5,6 +5,7 @@ body
     margin: 0%;
     padding: 0%;
         background-color: rgb(163, 202, 247);
+        font-family: "Archivo Black", sans-serif;
 
 }
 main
@@ -34,22 +35,49 @@ main div:hover
 {
     color: white;
 }
-@media (orientation: portrait)
+@media(orientation: portrait)
 {
     main
     {
-        grid-template-columns:  auto auto  auto;
-       
+        grid-template-columns:  auto auto auto; 
+    }
+@media (max-width: 500px)
+{
+    main
+    {
+        gap: 5px;      
+    }
+    main div
+    {
+        font-size: 70px;
+        min-height: 200px;
     }
 }
+}
+@media(orientation: landscape)
+{
+@media(max-width: 900px)    
+{
+    main 
+    {
+        gap:5px;
+    }
+    main div 
+    {
+        font-size: 70px;
+        min-height: 200px;
+    }
+}
+}
+
 #floating 
 {
     position: fixed;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    height: 100vh;
-    width: 100vw;
+    height: 100%;
+    width: 100%;
     text-align: center;
     align-content: center;
     justify-content: center;
@@ -80,4 +108,36 @@ marquee
   font-family: "Fleur De Leah", cursive;
   font-weight: 400;
   font-style: normal;
+}
+h1
+{
+    position: absolute;
+    font-family: "Archivo Black", sans-serif;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.151);
+    border-radius: 30px;
+    padding: 10px;
+}
+#Patch
+{
+    width: 100%;
+    text-align: left;
+    justify-self: center;
+    font-size: 15px;
+    color:  rgb(53, 72, 102);
+    transition: 0.5s ease;
+    margin-left: 20px
+}
+#Patch h3
+{
+    text-decoration: underline wavy 2px ;
+}
+img
+{
+    max-width: 100%;
+    object-fit: contain;
+}
+#pn
+{
+    visibility: hidden;
 }
